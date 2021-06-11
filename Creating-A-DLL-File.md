@@ -3,7 +3,7 @@ In this page you will learn how to create your own DLL files and where to put th
 ## Rules
 There are a few rules you need to learn before we go any further. These are really important.
 
-* DLL file **MUST** be a .NET DLL.
+* DLL files **MUST** be a .NET DLL.
 * Class name **MUST** match with the file name. For example, if your file name is *TestDLL.dll* then your class name **MUST** be *TestDLL*.
 * The class **MUST NOT** use namespaces (Maybe you can play around it and use something like *MyNamespace.MyClass.dll* but I didn't test it. It is better not to use them). You can use namespaces in other parts of your project but the class associated with your DLL name must not use any namespace.
 * You **MUST** implement [in game methods](In-Game-Methods) with their parameters. For example, if you want to call *BannerlordGameStart* then you should reference to ***TaleWorlds.Core.dll*** and use *TaleWorlds.Core.Game* and *TaleWorlds.Core.IGameStarter* as a parameter. I didn't test the methods without parameters but it will probably cause crashes. 
