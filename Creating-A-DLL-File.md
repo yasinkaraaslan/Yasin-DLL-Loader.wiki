@@ -1,4 +1,3 @@
-# Creating A DLL File
 In this page you will learn how to create your own DLL files and where to put them.
 
 ## Rules
