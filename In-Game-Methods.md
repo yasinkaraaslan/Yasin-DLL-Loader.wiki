@@ -5,7 +5,7 @@ For more information about MBSubModuleBase click [here](https://docs.bannerlordm
 ### BannerlordModuleLoad (void)
 This method is called during OnSubModuleLoad method, which is called during the first loading screen of the game, always the first override to be called, this is where you should be doing the bulk of your initial setup.
 
-### BannerlordGameStart (TaleWorlds.Core.Game, IGameStarter)
+### BannerlordGameStart (TaleWorlds.Core.Game, TaleWorlds.Core.IGameStarter)
 This method is called during OnGameStart method, which is called immediately upon loading after selecting a game mode (submodule) from the main menu.
 
 ### BannerlordGameLoad (TaleWorlds.Core.Game, object)
