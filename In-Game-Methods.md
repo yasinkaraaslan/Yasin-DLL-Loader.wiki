@@ -1,4 +1,4 @@
-For now there are 5 methods you can use. To use them you need to create public static methods with their names in your class. I want to change the method calling system later on, so you will be able to call every method in MBSubModuleBase class.
+For now there are 5 methods you can use. To use them you need to create *public static* methods with their names in your class. I want to change the method calling system later on, so you will be able to call every method in MBSubModuleBase class.
 
 For more information about MBSubModuleBase click [here](https://docs.bannerlordmodding.com/_csharp-api/mountandblade/mbsubmodulebase.html).
 
